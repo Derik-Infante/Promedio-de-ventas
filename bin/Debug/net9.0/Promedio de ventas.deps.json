@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Promedio de ventas/1.0.0": {
+        "runtime": {
+          "Promedio de ventas.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Promedio de ventas/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

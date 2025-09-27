@@ -1,0 +1,14 @@
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de ventas\bin\Debug\net9.0\Promedio de ventas.exe
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de ventas\bin\Debug\net9.0\Promedio de ventas.deps.json
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de ventas\bin\Debug\net9.0\Promedio de ventas.runtimeconfig.json
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de ventas\bin\Debug\net9.0\Promedio de ventas.dll
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de ventas\bin\Debug\net9.0\Promedio de ventas.pdb
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de ventas\obj\Debug\net9.0\Promedio de ventas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de ventas\obj\Debug\net9.0\Promedio de ventas.AssemblyInfoInputs.cache
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de ventas\obj\Debug\net9.0\Promedio de ventas.AssemblyInfo.cs
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de ventas\obj\Debug\net9.0\Promedio de ventas.csproj.CoreCompileInputs.cache
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de ventas\obj\Debug\net9.0\Promedio de ventas.dll
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de ventas\obj\Debug\net9.0\refint\Promedio de ventas.dll
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de ventas\obj\Debug\net9.0\Promedio de ventas.pdb
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de ventas\obj\Debug\net9.0\Promedio de ventas.genruntimeconfig.cache
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de ventas\obj\Debug\net9.0\ref\Promedio de ventas.dll
